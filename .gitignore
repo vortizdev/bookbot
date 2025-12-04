@@ -1,0 +1,6 @@
+# Ignore /books directory. Data files are stored in there.
+/books
+
+# Ignore compiled Python files
+__pycache__
+.pyc
